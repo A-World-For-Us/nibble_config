@@ -24,7 +24,7 @@ jobs:
         include:
           # Newest supported Elixir/Erlang pair.
           - elixir: "1.20"
-            otp: "29.0"
+            otp: "29.2"
             lint: true
 
           - elixir: "1.19"
@@ -33,7 +33,7 @@ jobs:
 
           # Oldest version supported
           - elixir: "1.17"
-            otp: "25.3"
+            otp: "26.2"
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
